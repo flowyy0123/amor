@@ -435,7 +435,7 @@
                         <div class="time-display"><span id="currentTime">0:00</span><span id="duration">0:00</span></div>
                     </div>
                 </div>
-                <audio id="audioElement" src="{{ asset('audio/Sunflower.mp3') }}" preload="metadata"></audio>
+                <audio id="audioElement" src="{{ asset('audio/sunflower.mp3') }}" preload="metadata"></audio>
             </div>
         </div>
 
@@ -620,7 +620,7 @@
                 duration: 0.4,
                 opacity: 0,
                 onComplete: () => {
-                    window.location.href = document.referrer || '/';
+                    window.location.href = document.referrer || '/halaman-selanjutnya';
                 }
             });
         });
